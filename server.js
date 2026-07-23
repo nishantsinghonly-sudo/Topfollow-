@@ -8,9 +8,9 @@ const app = express();
 app.use(cors());
 app.use(bodyParser.json());
 
-// 🔴 REPLACE WITH YOUR REAL API ID AND HASH FROM https://my.telegram.org/apps
-const apiId = 1234567;          // ← change this
-const apiHash = 'your_api_hash_here'; // ← change this
+// 🔑 REPLACE THESE TWO LINES WITH YOUR REAL DATA
+const apiId = 37407204;
+const apiHash = '84e587803dd099d16ee819b02c57b077';
 
 const sessionStore = new Map();
 
